@@ -24,7 +24,7 @@ text{font-family:"Segoe UI",-apple-system,Helvetica,Arial,sans-serif}
 <text class="nm" x="64" y="128">Đoàn Hoàng Việt</text>
 <text class="rot r0" x="66" y="184">AI / Backend Engineering</text><text class="rot r1" x="66" y="184">Python · FastAPI · Z3 · Postgres</text><text class="rot r2" x="66" y="184">Open to internship and part-time</text>
 <text class="sch" x="66" y="222">Information Systems @ UIT, VNU-HCM</text>
-<g class="pill"><rect x="64" y="248" width="236" height="34" rx="17" fill="#0e4429"/>
+<g class="pill"><rect x="64" y="248" width="292" height="34" rx="17" fill="#0e4429"/>
 <circle class="dot" cx="86" cy="265" r="6" fill="#39d353"/>
 <text x="102" y="272" fill="#e6edf3" font-size="17">Ho Chi Minh City · Remote</text></g>
 </svg>

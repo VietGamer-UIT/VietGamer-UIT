@@ -1,35 +1,89 @@
-# Doan Hoang Viet
+<p align="center">
+  <img src="assets/banner.svg" alt="Đoàn Hoàng Việt. AI and backend engineering, Information Systems at UIT, VNU-HCM. Open to internship and part-time." width="100%">
+</p>
 
-AI / Backend Engineering · Second-year Information Systems student at the University of Information Technology (UIT), VNU-HCM
+<p align="center">
+  <a href="https://viet-gamer.vercel.app"><img src="https://img.shields.io/badge/Portfolio-viet--gamer.vercel.app-238636?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/vietgamervg"><img src="https://img.shields.io/badge/LinkedIn-vietgamervg-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:skyvdygaming@gmail.com"><img src="https://img.shields.io/badge/Email-skyvdygaming%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: skyvdygaming@gmail.com"></a>
+</p>
 
-I build Python-based backend services and AI applications, with a focus on machine learning, information retrieval, retrieval-augmented generation, and agentic workflows. I am currently seeking internship or part-time opportunities in AI and backend engineering.
+I'm a second-year Information Systems student at UIT, VNU-HCM. Most of my code is Python and FastAPI, and I build AI features that a person can check. TrustAgent quotes the sentence of law behind each verdict. Sentrix gets a customer's complaint to the staff while the customer is still at the table.
 
-Ho Chi Minh City, Vietnam · Expected graduation: 2029
+I'm looking for an AI or backend internship or part-time role, in Ho Chi Minh City or remote.
 
-[Portfolio](https://viet-gamer.vercel.app) · [LinkedIn](https://www.linkedin.com/in/vietgamervg/) · [Email](mailto:skyvdygaming@gmail.com)
+<img src="assets/divider.svg" width="100%" alt="">
 
-## Selected Projects
+## Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### [TrustAgent](https://github.com/VietGamer-UIT/TrustAgent)
 
-An independent project exploring Vietnamese legal information retrieval, RAG, and constraint-based verification.
+<a href="https://trustagent-vn.vercel.app"><img src="https://img.shields.io/badge/live-trustagent--vn.vercel.app-000000?style=flat-square&logo=vercel" alt="Live demo"></a>
+<img src="https://img.shields.io/badge/solo-project-30363d?style=flat-square" alt="Solo project">
 
-The repository combines FastAPI/LangGraph with ChromaDB retrieval and Z3-based logic checks. Earlier competition components include BM25, dense retrieval, and reranking.
+You describe a business activity in Vietnamese, such as a contract clause or a data leak, and TrustAgent checks it against 16 rules from Vietnamese laws and decrees. A person confirms the facts it read, then the Z3 solver gives the verdict.
 
-Top 30 of 112 teams at the Vietnam–Korea INNOSTAR 2026 Startup Competition; final-round participant in UIT Data Science Challenge 2026 in both LegalIR and LegalQA.
+It runs on Vercel's free plan. In my load test, 1,000 checks started within 10 seconds and every one finished without an error.
 
-### [Sentrix](https://github.com/VietGamer-UIT/Sentrix) · [Demo](https://sentrix-coral.vercel.app)
+**Built with** Python, FastAPI, Z3, Next.js, Postgres<br>
+**Competition** Top 30 of 112 teams, Vietnam–Korea INNOSTAR 2026
 
-Three-person team project for AISC 2026: a voice-first customer feedback and service-recovery platform for restaurants and cafés.
+</td>
+<td width="50%" valign="top">
 
-Built with FastAPI, Whisper, Gemini Flash-Lite, aspect-based sentiment analysis, React, and Firebase Firestore. The platform includes four-layer anti-fraud validation, and the repository documents 28 passing automated test scenarios.
+### [Sentrix](https://github.com/VietGamer-UIT/Sentrix)
 
-## Technical Skills
+<a href="https://sentrix-coral.vercel.app"><img src="https://img.shields.io/badge/demo-sentrix--coral.vercel.app-000000?style=flat-square&logo=vercel" alt="Demo"></a>
+<img src="https://img.shields.io/badge/team_of_3-I_led_it-30363d?style=flat-square" alt="Team of three, I led it">
 
-**Backend:** Python · FastAPI · REST APIs · SQL · PostgreSQL
-**AI & ML:** Machine Learning · RAG · LangGraph · Information Retrieval
-**Engineering:** Git · Docker · Software Testing
+Customers at a restaurant or café send voice or text feedback from their table. Whisper turns speech into text, Gemini Flash-Lite works out what each comment is about and flags requests for help, and the staff dashboard shows them before the customer leaves.
 
-## Research & Activities
+Four checks catch repeat submissions, bad audio, meaningless content and voucher overuse. The repo has 28 test scenarios that pass.
 
-Co-author of “Survey-Aware Explainable Machine Learning for Cost-Related Unmet Medical Care Among U.S. Adults,” presented at HEALTHINFO IV 2026 on October 3, 2026. Methods include survey-aware evaluation, household-level splitting, classical ML models, and TreeSHAP.
+**Built with** FastAPI, Whisper, Gemini Flash-Lite, Firestore, React<br>
+**Competition** AISC 2026, presented in round 2
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Research
+
+I co-wrote and presented *Survey-Aware Explainable Machine Learning for Cost-Related Unmet Medical Care Among U.S. Adults* at HEALTHINFO IV, UIT, on 3 October 2026. Our team used about 32,000 adult records from the 2024 NHIS and compared logistic regression, random forest and XGBoost, with survey weights and TreeSHAP.
+
+</td>
+<td width="50%" valign="top">
+
+### Competitions
+
+- **INNOSTAR 2026** (Vietnam–Korea): Top 30 of 112 teams with TrustAgent
+- **UIT Data Science Challenge 2026**: reached the final round in LegalIR and LegalQA
+- **AISC 2026**: presented Sentrix in round 2
+
+</td>
+</tr>
+</table>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,docker,githubactions,git,react,nextjs,firebase,cpp&perline=10" alt="Python, FastAPI, PostgreSQL, Docker, GitHub Actions, Git, React, Next.js, Firebase, C++">
+</p>
+
+I also work with LangGraph, RAG, Z3, Whisper, Gemini, scikit-learn, XGBoost, SHAP and SQL Server.
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VietGamer-UIT/VietGamer-UIT/main/profile-3d-contrib/profile-night-view.svg">
+    <img src="https://raw.githubusercontent.com/VietGamer-UIT/VietGamer-UIT/main/profile-3d-contrib/profile-green-animate.svg" alt="My GitHub contributions drawn as a 3D city" width="100%">
+  </picture>
+</p>

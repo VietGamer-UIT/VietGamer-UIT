@@ -10,8 +10,6 @@
 
 I'm a second-year Information Systems student at UIT, VNU-HCM. Most of my code is Python and FastAPI, and I build AI features that a person can check. TrustAgent quotes the sentence of law behind each verdict. Sentrix gets a customer's complaint to the staff while the customer is still at the table.
 
-I'm looking for an AI or backend internship or part-time role, in Ho Chi Minh City or remote.
-
 <img src="assets/divider.svg" width="100%" alt="">
 
 ## Projects

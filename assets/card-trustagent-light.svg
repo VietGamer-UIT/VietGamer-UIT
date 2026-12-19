@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="500" viewBox="0 0 600 500" role="img" aria-label="TrustAgent, a solo project: checks a business activity described in Vietnamese against 16 rules from Vietnamese laws and decrees. A person confirms the facts, then the Z3 solver gives the verdict. Load test: 1,000 checks in 10 seconds with no errors. Top 30 of 112 teams at INNOSTAR 2026.">
+<style>
+text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Inter,"Helvetica Neue",Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,"Cascadia Code",Consolas,Menlo,"DejaVu Sans Mono",monospace}
+.in{animation:in .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.dot{transform-box:fill-box;transform-origin:center;animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.7);opacity:.35}}
+.flow{stroke-dasharray:4 6;animation:flow 1.2s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-20}}
+.sweep{animation:sweep 6s ease-in-out infinite}
+@keyframes sweep{0%,15%{transform:translateX(-200px)}60%,100%{transform:translateX(1400px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="599" height="499" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
+<clipPath id="cl"><rect width="600" height="500" rx="16"/></clipPath>
+<g clip-path="url(#cl)"><rect width="600" height="4" fill="#0969da" opacity=".9"/><rect class="sweep" width="180" height="4" fill="#ffffff" opacity=".55"/></g>
+<g class="in" style="animation-delay:0.10s"><rect x="32" y="30" width="116" height="26" rx="13" fill="none" stroke="#d0d7de"/>
+<text class="m" x="43" y="47.5" font-size="13" fill="#59636e">solo project</text></g>
+<g class="in" style="animation-delay:0.22s"><rect x="155.6" y="30" width="65" height="26" rx="13" fill="none" stroke="#0969da"/>
+<circle class="dot" cx="169.6" cy="43" r="4" fill="#1a7f37"/>
+<text class="m" x="179.6" y="47.5" font-size="13" fill="#59636e">live</text></g>
+<text class="in" style="animation-delay:0.34s" x="32" y="106" font-size="36" font-weight="700" fill="#1f2328">TrustAgent</text>
+<text class="m in" style="animation-delay:0.34s" x="568" y="104" font-size="26" fill="#0969da" text-anchor="end">↗</text>
+<text class="in" style="animation-delay:0.46s" x="32" y="142" font-size="19" fill="#59636e">Checks a business activity in Vietnamese against the</text>
+<text class="in" style="animation-delay:0.46s" x="32" y="169" font-size="19" fill="#59636e">law, and quotes the sentence behind each verdict.</text>
+<g class="in" style="animation-delay:0.58s"><rect x="32" y="222" width="260" height="104" rx="12" fill="#ffffff" stroke="#d0d7de"/><text x="50" y="270" font-size="36" font-weight="700" fill="#0969da">16</text>
+<text x="50" y="296" font-size="15" fill="#59636e">rules from Vietnamese laws</text>
+<text x="50" y="315" font-size="15" fill="#59636e">and decrees</text>
+</g>
+<g class="in" style="animation-delay:0.70s"><rect x="308" y="222" width="260" height="104" rx="12" fill="#ffffff" stroke="#d0d7de"/><text x="326" y="270" font-size="36" font-weight="700" fill="#0969da">1,000</text>
+<text x="326" y="296" font-size="15" fill="#59636e">checks in 10 s on Vercel&#x27;s</text>
+<text x="326" y="315" font-size="15" fill="#59636e">free plan, zero errors</text>
+</g>
+<line class="flow" x1="99" y1="365" x2="501" y2="365" stroke="#0969da" stroke-width="2"/>
+<g class="in" style="animation-delay:1.00s"><rect x="72" y="350" width="54" height="30" rx="8" fill="#f6f8fa" stroke="#0969da"/><text class="m" x="99" y="370" font-size="14" fill="#1f2328" text-anchor="middle">read</text></g>
+<g class="in" style="animation-delay:1.15s"><rect x="194" y="350" width="79" height="30" rx="8" fill="#f6f8fa" stroke="#0969da"/><text class="m" x="233" y="370" font-size="14" fill="#1f2328" text-anchor="middle">confirm</text></g>
+<g class="in" style="animation-delay:1.30s"><rect x="349" y="350" width="37" height="30" rx="8" fill="#f6f8fa" stroke="#0969da"/><text class="m" x="367" y="370" font-size="14" fill="#1f2328" text-anchor="middle">Z3</text></g>
+<g class="in" style="animation-delay:1.45s"><rect x="462" y="350" width="79" height="30" rx="8" fill="#f6f8fa" stroke="#0969da"/><text class="m" x="501" y="370" font-size="14" fill="#1f2328" text-anchor="middle">verdict</text></g>
+<g class="in" style="animation-delay:0.88s"><rect x="32" y="402" width="72" height="28" rx="14.0" fill="#eaeef2" stroke="#d0d7de"/><text class="m" x="68" y="421.0" font-size="14" fill="#1f2328" text-anchor="middle">Python</text></g>
+<g class="in" style="animation-delay:0.94s"><rect x="112" y="402" width="81" height="28" rx="14.0" fill="#eaeef2" stroke="#d0d7de"/><text class="m" x="153" y="421.0" font-size="14" fill="#1f2328" text-anchor="middle">FastAPI</text></g>
+<g class="in" style="animation-delay:1.00s"><rect x="201" y="402" width="39" height="28" rx="14.0" fill="#eaeef2" stroke="#d0d7de"/><text class="m" x="221" y="421.0" font-size="14" fill="#1f2328" text-anchor="middle">Z3</text></g>
+<g class="in" style="animation-delay:1.06s"><rect x="248" y="402" width="81" height="28" rx="14.0" fill="#eaeef2" stroke="#d0d7de"/><text class="m" x="288" y="421.0" font-size="14" fill="#1f2328" text-anchor="middle">Next.js</text></g>
+<g class="in" style="animation-delay:1.12s"><rect x="337" y="402" width="89" height="28" rx="14.0" fill="#eaeef2" stroke="#d0d7de"/><text class="m" x="381" y="421.0" font-size="14" fill="#1f2328" text-anchor="middle">Postgres</text></g>
+<line x1="32" y1="448" x2="568" y2="448" stroke="#d0d7de"/>
+<text class="in" style="animation-delay:1.30s" x="32" y="477" font-size="16" fill="#59636e"><tspan fill="#bc4c00">★</tspan>  Top 30 of 112 teams · INNOSTAR 2026</text>
+</svg>

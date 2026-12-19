@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="8" viewBox="0 0 1200 8" role="presentation">
-<style>.m{animation:run 7s cubic-bezier(.4,0,.2,1) infinite}@keyframes run{from{transform:translateX(-360px)}to{transform:translateX(1200px)}}@media (prefers-reduced-motion:reduce){.m{animation:none;opacity:0}}</style>
-<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#3fb950" stop-opacity="0"/><stop offset=".45" stop-color="#3fb950"/><stop offset=".55" stop-color="#58a6ff"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></linearGradient></defs>
-<rect y="3" width="1200" height="2" rx="1" fill="#8c959f" fill-opacity=".35"/>
-<rect class="m" y="2.5" width="360" height="3" rx="1.5" fill="url(#g)"/>
-</svg>

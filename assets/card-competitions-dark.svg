@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="430" viewBox="0 0 600 430" role="img" aria-label="Competitions: INNOSTAR 2026 Top 30 of 112 teams with TrustAgent; UIT Data Science Challenge 2026 final round in LegalIR and LegalQA; AISC 2026, presented Sentrix in round 2.">
+<style>
+text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Inter,"Helvetica Neue",Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,"Cascadia Code",Consolas,Menlo,"DejaVu Sans Mono",monospace}
+.in{animation:in .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.dot{transform-box:fill-box;transform-origin:center;animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.7);opacity:.35}}
+.flow{stroke-dasharray:4 6;animation:flow 1.2s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-20}}
+.sweep{animation:sweep 6s ease-in-out infinite}
+@keyframes sweep{0%,15%{transform:translateX(-200px)}60%,100%{transform:translateX(1400px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="599" height="429" rx="16" fill="#161b22" stroke="#30363d"/>
+<clipPath id="cl"><rect width="600" height="430" rx="16"/></clipPath>
+<g clip-path="url(#cl)"><rect width="600" height="4" fill="#f0883e" opacity=".9"/><rect class="sweep" width="180" height="4" fill="#ffffff" opacity=".55"/></g>
+<text class="m in" x="32" y="48" font-size="13" fill="#9198a1">COMPETITIONS · 2026</text>
+<line x1="44" y1="108" x2="44" y2="340" stroke="#30363d" stroke-width="2"/>
+<line x1="44" y1="108" x2="44" y2="340" stroke="#f0883e" stroke-width="2"><animate attributeName="y2" values="108;340" dur="1.4s" fill="freeze"/></line>
+<g class="in" style="animation-delay:0.25s"><circle cx="44" cy="108" r="8" fill="#161b22" stroke="#f0883e" stroke-width="2.5"/><circle cx="44" cy="108" r="3" fill="#f0883e"/><text x="70" y="115" font-size="21" font-weight="700" fill="#e6edf3">INNOSTAR 2026<tspan font-weight="400" fill="#9198a1" font-size="16">  Vietnam–Korea</tspan></text><text x="70" y="148" font-size="17" fill="#9198a1"><tspan fill="#f0883e" font-weight="700">Top 30</tspan>  of 112 teams, with TrustAgent</text></g>
+<g class="in" style="animation-delay:0.55s"><circle cx="44" cy="224" r="8" fill="#161b22" stroke="#f0883e" stroke-width="2.5"/><circle cx="44" cy="224" r="3" fill="#f0883e"/><text x="70" y="231" font-size="21" font-weight="700" fill="#e6edf3">UIT Data Science Challenge<tspan font-weight="400" fill="#9198a1" font-size="16">  2026</tspan></text><text x="70" y="264" font-size="17" fill="#9198a1"><tspan fill="#f0883e" font-weight="700">Final round</tspan>  LegalIR and LegalQA</text></g>
+<g class="in" style="animation-delay:0.85s"><circle cx="44" cy="340" r="8" fill="#161b22" stroke="#f0883e" stroke-width="2.5"/><circle cx="44" cy="340" r="3" fill="#f0883e"/><text x="70" y="347" font-size="21" font-weight="700" fill="#e6edf3">AISC 2026</text><text x="70" y="380" font-size="17" fill="#9198a1"><tspan fill="#f0883e" font-weight="700">Round 2</tspan>  presented Sentrix</text></g>
+</svg>

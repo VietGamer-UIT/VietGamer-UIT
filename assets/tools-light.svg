@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="312" viewBox="0 0 1200 312" role="img" aria-label="Tools. Languages: Python, SQL, C++. Backend &amp; data: FastAPI, PostgreSQL, SQL Server, Firebase. AI &amp; ML: LangGraph, RAG, Z3, Whisper, Gemini, scikit-learn, XGBoost, SHAP. Web &amp; DevOps: React, Next.js, Docker, GitHub Actions, Git.">
+<style>
+text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Inter,"Helvetica Neue",Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,"Cascadia Code",Consolas,Menlo,"DejaVu Sans Mono",monospace}
+.in{animation:in .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.dot{transform-box:fill-box;transform-origin:center;animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.7);opacity:.35}}
+.flow{stroke-dasharray:4 6;animation:flow 1.2s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-20}}
+.sweep{animation:sweep 6s ease-in-out infinite}
+@keyframes sweep{0%,15%{transform:translateX(-200px)}60%,100%{transform:translateX(1400px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="1199" height="311" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
+<g class="in" style="animation-delay:0.10s"><rect x="32" y="32" width="6" height="38" rx="3" fill="#0969da"/><text x="52" y="57" font-size="19" font-weight="700" fill="#1f2328">Languages</text></g>
+<g class="in" style="animation-delay:0.30s"><rect x="240" y="32" width="100" height="38" rx="19" fill="#ffffff" stroke="#d0d7de"/><circle cx="258" cy="51" r="5" fill="#0969da"/><text class="m" x="271" y="56.5" font-size="16" fill="#1f2328">Python</text></g>
+<g class="in" style="animation-delay:0.35s"><rect x="350" y="32" width="71" height="38" rx="19" fill="#ffffff" stroke="#d0d7de"/><circle cx="368" cy="51" r="5" fill="#0969da"/><text class="m" x="381" y="56.5" font-size="16" fill="#1f2328">SQL</text></g>
+<g class="in" style="animation-delay:0.40s"><rect x="430" y="32" width="71" height="38" rx="19" fill="#ffffff" stroke="#d0d7de"/><circle cx="448" cy="51" r="5" fill="#0969da"/><text class="m" x="461" y="56.5" font-size="16" fill="#1f2328">C++</text></g>
+<g class="in" style="animation-delay:0.40s"><rect x="32" y="102" width="6" height="38" rx="3" fill="#1a7f37"/><text x="52" y="127" font-size="19" font-weight="700" fill="#1f2328">Backend &amp; data</text></g>
+<g class="in" style="animation-delay:0.45s"><rect x="240" y="102" width="109" height="38" rx="19" fill="#ffffff" stroke="#d0d7de"/><circle cx="258" cy="121" r="5" fill="#1a7f37"/><text class="m" x="271" y="126.5" font-size="16" fill="#1f2328">FastAPI</text></g>
+<g class="in" style="animation-delay:0.50s"><rect x="359" y="102" width="138" height="38" rx="19" fill="#ffffff" stroke="#d0d7de"/><circle cx="377" cy="121" r="5" fill="#1a7f37"/><text class="m" x="390" y="126.5" font-size="16" fill="#1f2328">PostgreSQL</text></g>
+<g class="in" style="animation-delay:0.55s"><rect x="507" y="102" width="138" height="38" rx="19" fill="#ffffff" stroke="#d0d7de"/><circle cx="525" cy="121" r="5" fill="#1a7f37"/><text class="m" x="538" y="126.5" font-size="16" fill="#1f2328">SQL Server</text></g>
+<g class="in" style="animation-delay:0.60s"><rect x="655" y="102" width="119" height="38" rx="19" fill="#ffffff" stroke="#d0d7de"/><circle cx="673" cy="121" r="5" fill="#1a7f37"/><text class="m" x="686" y="126.5" font-size="16" fill="#1f2328">Firebase</text></g>
+<g class="in" style="animation-delay:0.70s"><rect x="32" y="172" width="6" height="38" rx="3" fill="#8250df"/><text x="52" y="197" font-size="19" font-weight="700" fill="#1f2328">AI &amp; ML</text></g>
+<g class="in" style="animation-delay:0.65s"><rect x="240" y="172" width="128" height="38" rx="19" fill="#ffffff" stroke="#d0d7de"/><circle cx="258" cy="191" r="5" fill="#8250df"/><text class="m" x="271" y="196.5" font-size="16" fill="#1f2328">LangGraph</text></g>
+<g class="in" style="animation-delay:0.70s"><rect x="378" y="172" width="71" height="38" rx="19" fill="#ffffff" stroke="#d0d7de"/><circle cx="396" cy="191" r="5" fill="#8250df"/><text class="m" x="409" y="196.5" font-size="16" fill="#1f2328">RAG</text></g>
+<g class="in" style="animation-delay:0.75s"><rect x="459" y="172" width="61" height="38" rx="19" fill="#ffffff" stroke="#d0d7de"/><circle cx="477" cy="191" r="5" fill="#8250df"/><text class="m" x="490" y="196.5" font-size="16" fill="#1f2328">Z3</text></g>
+<g class="in" style="animation-delay:0.80s"><rect x="530" y="172" width="109" height="38" rx="19" fill="#ffffff" stroke="#d0d7de"/><circle cx="548" cy="191" r="5" fill="#8250df"/><text class="m" x="561" y="196.5" font-size="16" fill="#1f2328">Whisper</text></g>
+<g class="in" style="animation-delay:0.85s"><rect x="650" y="172" width="100" height="38" rx="19" fill="#ffffff" stroke="#d0d7de"/><circle cx="668" cy="191" r="5" fill="#8250df"/><text class="m" x="681" y="196.5" font-size="16" fill="#1f2328">Gemini</text></g>
+<g class="in" style="animation-delay:0.90s"><rect x="759" y="172" width="157" height="38" rx="19" fill="#ffffff" stroke="#d0d7de"/><circle cx="777" cy="191" r="5" fill="#8250df"/><text class="m" x="790" y="196.5" font-size="16" fill="#1f2328">scikit-learn</text></g>
+<g class="in" style="animation-delay:0.95s"><rect x="926" y="172" width="109" height="38" rx="19" fill="#ffffff" stroke="#d0d7de"/><circle cx="944" cy="191" r="5" fill="#8250df"/><text class="m" x="957" y="196.5" font-size="16" fill="#1f2328">XGBoost</text></g>
+<g class="in" style="animation-delay:1.00s"><rect x="1046" y="172" width="80" height="38" rx="19" fill="#ffffff" stroke="#d0d7de"/><circle cx="1064" cy="191" r="5" fill="#8250df"/><text class="m" x="1077" y="196.5" font-size="16" fill="#1f2328">SHAP</text></g>
+<g class="in" style="animation-delay:1.00s"><rect x="32" y="242" width="6" height="38" rx="3" fill="#bc4c00"/><text x="52" y="267" font-size="19" font-weight="700" fill="#1f2328">Web &amp; DevOps</text></g>
+<g class="in" style="animation-delay:1.05s"><rect x="240" y="242" width="90" height="38" rx="19" fill="#ffffff" stroke="#d0d7de"/><circle cx="258" cy="261" r="5" fill="#bc4c00"/><text class="m" x="271" y="266.5" font-size="16" fill="#1f2328">React</text></g>
+<g class="in" style="animation-delay:1.10s"><rect x="340" y="242" width="109" height="38" rx="19" fill="#ffffff" stroke="#d0d7de"/><circle cx="358" cy="261" r="5" fill="#bc4c00"/><text class="m" x="371" y="266.5" font-size="16" fill="#1f2328">Next.js</text></g>
+<g class="in" style="animation-delay:1.15s"><rect x="459" y="242" width="100" height="38" rx="19" fill="#ffffff" stroke="#d0d7de"/><circle cx="477" cy="261" r="5" fill="#bc4c00"/><text class="m" x="490" y="266.5" font-size="16" fill="#1f2328">Docker</text></g>
+<g class="in" style="animation-delay:1.20s"><rect x="569" y="242" width="176" height="38" rx="19" fill="#ffffff" stroke="#d0d7de"/><circle cx="587" cy="261" r="5" fill="#bc4c00"/><text class="m" x="600" y="266.5" font-size="16" fill="#1f2328">GitHub Actions</text></g>
+<g class="in" style="animation-delay:1.25s"><rect x="755" y="242" width="71" height="38" rx="19" fill="#ffffff" stroke="#d0d7de"/><circle cx="773" cy="261" r="5" fill="#bc4c00"/><text class="m" x="786" y="266.5" font-size="16" fill="#1f2328">Git</text></g>
+</svg>

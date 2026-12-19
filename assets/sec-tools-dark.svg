@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="84" viewBox="0 0 1200 84" role="img" aria-label="Tools">
+<style>
+text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Inter,"Helvetica Neue",Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,"Cascadia Code",Consolas,Menlo,"DejaVu Sans Mono",monospace}
+.in{animation:in .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.dot{transform-box:fill-box;transform-origin:center;animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.7);opacity:.35}}
+.flow{stroke-dasharray:4 6;animation:flow 1.2s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-20}}
+.sweep{animation:sweep 6s ease-in-out infinite}
+@keyframes sweep{0%,15%{transform:translateX(-200px)}60%,100%{transform:translateX(1400px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<text class="m in" x="2" y="34" font-size="16" fill="#58a6ff">03</text>
+<text class="in" style="animation-delay:0.22s" x="54" y="38" font-size="30" font-weight="700" fill="#e6edf3">Tools</text>
+<rect x="2" y="62" width="1196" height="2" rx="1" fill="#30363d"/>
+<rect x="2" y="61.5" width="120" height="3" rx="1.5" fill="#58a6ff"><animate attributeName="width" values="0;120" dur=".9s" fill="freeze"/></rect>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="430" viewBox="0 0 600 430" role="img" aria-label="Research: survey-aware explainable machine learning for cost-related unmet medical care among U.S. adults, presented at HEALTHINFO IV 2026.">
+<style>
+text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Inter,"Helvetica Neue",Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,"Cascadia Code",Consolas,Menlo,"DejaVu Sans Mono",monospace}
+.in{animation:in .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.dot{transform-box:fill-box;transform-origin:center;animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.7);opacity:.35}}
+.flow{stroke-dasharray:4 6;animation:flow 1.2s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-20}}
+.sweep{animation:sweep 6s ease-in-out infinite}
+@keyframes sweep{0%,15%{transform:translateX(-200px)}60%,100%{transform:translateX(1400px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="599" height="429" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
+<clipPath id="cl"><rect width="600" height="430" rx="16"/></clipPath>
+<g clip-path="url(#cl)"><rect width="600" height="4" fill="#8250df" opacity=".9"/><rect class="sweep" width="180" height="4" fill="#ffffff" opacity=".55"/></g>
+<text class="m in" x="32" y="48" font-size="13" fill="#59636e">RESEARCH · CO-AUTHOR</text>
+<text class="in" style="animation-delay:0.22s" x="32" y="88" font-size="22" font-weight="700" fill="#1f2328">Survey-Aware Explainable Machine Learning for</text>
+<text class="in" style="animation-delay:0.22s" x="32" y="118" font-size="22" font-weight="700" fill="#1f2328">Cost-Related Unmet Medical Care Among U.S.</text>
+<text class="in" style="animation-delay:0.22s" x="32" y="148" font-size="22" font-weight="700" fill="#1f2328">Adults</text>
+<g class="in" style="animation-delay:0.46s"><rect x="32" y="196" width="260" height="92" rx="12" fill="#ffffff" stroke="#d0d7de"/><text x="50" y="242" font-size="34" font-weight="700" fill="#8250df">~32,000</text><text x="50" y="269" font-size="15" fill="#59636e">adult records, NHIS 2024</text></g>
+<g class="in" style="animation-delay:0.58s"><rect x="308" y="196" width="260" height="92" rx="12" fill="#ffffff" stroke="#d0d7de"/><text x="326" y="242" font-size="34" font-weight="700" fill="#8250df">3</text><text x="326" y="269" font-size="15" fill="#59636e">models compared</text></g>
+<g class="in" style="animation-delay:0.70s"><rect x="32" y="304" width="182" height="28" rx="14.0" fill="#eaeef2" stroke="#d0d7de"/><text class="m" x="123" y="323.0" font-size="14" fill="#1f2328" text-anchor="middle">logistic regression</text></g>
+<g class="in" style="animation-delay:0.76s"><rect x="222" y="304" width="131" height="28" rx="14.0" fill="#eaeef2" stroke="#d0d7de"/><text class="m" x="287" y="323.0" font-size="14" fill="#1f2328" text-anchor="middle">random forest</text></g>
+<g class="in" style="animation-delay:0.82s"><rect x="361" y="304" width="81" height="28" rx="14.0" fill="#eaeef2" stroke="#d0d7de"/><text class="m" x="401" y="323.0" font-size="14" fill="#1f2328" text-anchor="middle">XGBoost</text></g>
+<g class="in" style="animation-delay:0.88s"><rect x="32" y="340" width="140" height="28" rx="14.0" fill="#eaeef2" stroke="#d0d7de"/><text class="m" x="102" y="359.0" font-size="14" fill="#1f2328" text-anchor="middle">survey weights</text></g>
+<g class="in" style="animation-delay:0.94s"><rect x="180" y="340" width="89" height="28" rx="14.0" fill="#eaeef2" stroke="#d0d7de"/><text class="m" x="224" y="359.0" font-size="14" fill="#1f2328" text-anchor="middle">TreeSHAP</text></g>
+<line x1="32" y1="380" x2="568" y2="380" stroke="#d0d7de"/>
+<text class="in" style="animation-delay:1.18s" x="32" y="408" font-size="16" fill="#59636e"><tspan fill="#bc4c00">◆</tspan>  Presented at HEALTHINFO IV, UIT, 3 Oct 2026</text>
+</svg>

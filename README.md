@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Đoàn Hoàng Việt. AI and backend engineering, Information Systems at UIT, VNU-HCM. Open to internship and part-time." width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+    <img src="assets/banner-dark.svg" alt="Đoàn Hoàng Việt. AI and backend engineering. Information Systems at UIT, VNU-HCM." width="100%">
+  </picture>
 </p>
 
 <p align="center">
@@ -79,9 +83,18 @@ I also work with LangGraph, RAG, Z3, Whisper, Gemini, scikit-learn, XGBoost, SHA
 
 <img src="assets/divider.svg" width="100%" alt="">
 
+## Activity
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VietGamer-UIT/VietGamer-UIT/main/profile-3d-contrib/profile-night-view.svg">
     <img src="https://raw.githubusercontent.com/VietGamer-UIT/VietGamer-UIT/main/profile-3d-contrib/profile-green-animate.svg" alt="My GitHub contributions drawn as a 3D city" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VietGamer-UIT/VietGamer-UIT/output/github-contribution-grid-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/VietGamer-UIT/VietGamer-UIT/output/github-contribution-grid-snake.svg" alt="A snake eating my GitHub contribution grid" width="100%">
   </picture>
 </p>

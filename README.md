@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-dark.svg" alt="Đoàn Hoàng Việt. AI and backend engineering. Information Systems at UIT, VNU-HCM." width="100%">
+    <img src="assets/banner-dark.svg" alt="Đoàn Hoàng Việt. AI and backend engineering. Information Systems at UIT, VNU-HCM. Intern Research Engineer at Trivita AI." width="100%">
   </picture>
 </p>
 
@@ -12,7 +12,7 @@
   <a href="mailto:skyvdygaming@gmail.com"><img src="https://img.shields.io/badge/Email-skyvdygaming%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: skyvdygaming@gmail.com"></a>
 </p>
 
-I'm a second-year Information Systems student at UIT, VNU-HCM. Most of my code is Python and FastAPI, and I build AI features that a person can check. TrustAgent quotes the sentence of law behind each verdict. Sentrix gets a customer's complaint to the staff while the customer is still at the table.
+I'm a second-year Information Systems student at UIT, VNU-HCM, and an Intern Research Engineer on the R&D team at Trivita AI since December 2026. Most of my code is Python and FastAPI, and I build AI features that a person can check. TrustAgent quotes the sentence of law behind each verdict. Sentrix gets a customer's complaint to the staff while the customer is still at the table.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sec-projects-light.svg"><img src="assets/sec-projects-dark.svg" alt="Projects" width="100%"></picture>
 

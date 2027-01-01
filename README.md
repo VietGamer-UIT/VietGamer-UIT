@@ -29,7 +29,7 @@ I'm a second-year Information Systems student at UIT, VNU-HCM, and an Intern Res
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-research-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-research-light.svg"><img src="assets/card-research-dark.svg" alt="Research: survey-aware explainable machine learning for cost-related unmet medical care among U.S. adults, presented at HEALTHINFO IV 2026." width="49%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-competitions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-competitions-light.svg"><img src="assets/card-competitions-dark.svg" alt="Competitions: INNOSTAR 2026 Top 30 of 112 teams with TrustAgent; UIT Data Science Challenge 2026 final round in LegalIR and LegalQA; AISC 2026, presented Sentrix in round 2." width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-competitions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-competitions-light.svg"><img src="assets/card-competitions-dark.svg" alt="Competitions: INNOSTAR 2026 Top 30 of 112 teams with TrustAgent; UIT Data Science Challenge 2026 public test in LegalIR and LegalQA; AISC 2026, presented Sentrix in round 2." width="49%"></picture>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-tools-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sec-tools-light.svg"><img src="assets/sec-tools-dark.svg" alt="Tools" width="100%"></picture>
